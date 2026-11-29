@@ -17,13 +17,14 @@
 - Waste management service
 
 ## Guides
-- [Waste management service Cape Coral homeowners can plan](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/waste-management-service-cape-coral/): Waste management service Cape Coral homeowners can plan with clear next steps. Review your project needs and call ADAPT WASTE Dumpster Rentals today.
+- [Garbage collection service Cape Coral](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/garbage-collection-service-cape-coral/): Garbage collection service Cape Coral for household or project waste. Call ADAPT WASTE Dumpster Rentals to discuss your needs and plan your next step.
 - [Dumpster rentals Cape Coral homeowners can plan around](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/dumpster-rentals-cape-coral/): Plan dumpster rentals Cape Coral projects with a clear checklist for size, access, and waste questions. Call ADAPT WASTE Dumpster Rentals today.
 - [Debris removal service Cape Coral property owners can discuss](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/debris-removal-service-cape-coral/): Get project debris addressed with a clear plan from a debris removal service Cape Coral customers can contact. Call ADAPT WASTE to discuss your cleanup.
-- [Garbage collection service Cape Coral](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/garbage-collection-service-cape-coral/): Garbage collection service Cape Coral for household or project waste. Call ADAPT WASTE Dumpster Rentals to discuss your needs and plan your next step.
 - [Junk removal service Cape Coral](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/junk-removal-service-cape-coral/): Junk removal service Cape Coral for clearing unwanted belongings. Call ADAPT WASTE Dumpster Rentals to describe the items and discuss your options.
+- [Waste management service Cape Coral homeowners can plan](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/waste-management-service-cape-coral/): Waste management service Cape Coral homeowners can plan with clear next steps. Review your project needs and call ADAPT WASTE Dumpster Rentals today.
 
 ## Newsroom
+- [ADAPT WASTE Dumpster Rentals Publishes Cape Coral Garbage Collection Guide](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/news/2026-11-29-adapt-waste-dumpster-rentals-publishes-cape-coral/): ADAPT WASTE Dumpster Rentals has published a guide to garbage collection service in Cape Coral, with a video, podcast and audio version. (2026-11-29)
 - [ADAPT WASTE Dumpster Rentals Publishes Cape Coral Waste Management Guide](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/news/2026-11-27-adapt-waste-dumpster-rentals-publishes-cape-coral/): ADAPT WASTE Dumpster Rentals has published a Cape Coral waste management guide, with video, podcast, audio and website versions available. (2026-11-27)
 - [ADAPT WASTE Shares Cape Coral Waste Planning Guide and Media](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/news/2026-11-24-adapt-waste-shares-cape-coral-waste-planning-guide/): ADAPT WASTE Dumpster Rentals has published a Cape Coral waste management guide, video, podcast episode, SoundCloud audio version and website article. (2026-11-24)
 - [ADAPT WASTE Dumpster Rentals Shares Cape Coral Rental Guide](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/news/2026-11-23-adapt-waste-dumpster-rentals-shares-cape-coral/): ADAPT WASTE Dumpster Rentals published a Cape Coral dumpster rental guide in several formats, including a website article, YouTube video and podcast. (2026-11-23)
@@ -40,4 +41,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/news/rss.xml)
-- [Main resource site](https://adapt-waste-cape-coral-rentals.localbusinesses1.chatgpt.site)
+- [Main resource site](https://adapt-waste-cape-coral-rentals.localbusinesses1.chatgpt.site/news/2026-11-24-adapt-waste-dumpster-rentals-publishes-cape-coral-waste)
