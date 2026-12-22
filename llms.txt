@@ -17,8 +17,9 @@
 - Waste management service
 
 ## Guides
-- [Dumpster rentals Cape Coral homeowners can plan around](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/dumpster-rentals-cape-coral/): Plan dumpster rentals Cape Coral projects with a clear checklist for size, access, and waste questions. Call ADAPT WASTE Dumpster Rentals today.
+- [Waste management service Cape Coral homeowners can plan](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/waste-management-service-cape-coral/): Waste management service Cape Coral homeowners can plan with clear next steps. Review your project needs and call ADAPT WASTE Dumpster Rentals today.
 - [Dumpster Rental Near Me in Cape Coral](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/dumpster-rental-near-me-cape-coral/): If you are asking "dumpster rental near me in cape coral," start with a provider that serves your part of Cape Coral and can explain container size, placement
+- [Dumpster rentals Cape Coral homeowners can plan around](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/dumpster-rentals-cape-coral/): Plan dumpster rentals Cape Coral projects with a clear checklist for size, access, and waste questions. Call ADAPT WASTE Dumpster Rentals today.
 - [Dumpster Rental Fort Myers](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/dumpster-rental-fort-myers/): If you are asking about dumpster rental fort myers, start by confirming that the provider can serve your exact address and handle the material from your
 - [30 Yard Dumpster Rentals](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/30-yard-dumpster-rentals/): If you are looking for 30 yard dumpster rentals, this size is generally suited to a large cleanout, a substantial renovation, or a construction job with plent
 - [20 Yard Dumpster Rentals in Cape Coral](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/20-yard-dumpster-rentals-cape-coral/): If you're asking about 20 yard dumpster rentals in cape coral, a 20-yard container can suit a home cleanout, renovation, or other project that creates more
@@ -31,7 +32,6 @@
 - [Questions to Ask Before Dumpster Rental in Cape Coral](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/questions-to-ask-before-dumpster-rental-in-cape-coral/): If you are asking what questions to ask before dumpster rental in Cape Coral, start with the size, rental period, included services, disposal rules, placement
 - [How Much Does a Dumpster Rental Cost in Cape Coral?](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/how-much-does-a-dumpster-rental-cost-in-cape-coral/): If you are asking, "how much does a dumpster rental cost in cape coral?" there isn't one flat price that fits every job.
 - [Can I Put Junk in a Dumpster in Cape Coral?](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/can-i-put-junk-in-a-dumpster-in-cape-coral/): If you're asking, "can i put junk in a dumpster in cape coral?" the short answer is usually yes, if the items are accepted by the rental provider and the load
-- [Waste management service Cape Coral homeowners can plan](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/waste-management-service-cape-coral/): Waste management service Cape Coral homeowners can plan with clear next steps. Review your project needs and call ADAPT WASTE Dumpster Rentals today.
 - [Garbage collection service Cape Coral](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/garbage-collection-service-cape-coral/): Garbage collection service Cape Coral for household or project waste. Call ADAPT WASTE Dumpster Rentals to discuss your needs and plan your next step.
 - [Debris removal service Cape Coral property owners can discuss](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/debris-removal-service-cape-coral/): Get project debris addressed with a clear plan from a debris removal service Cape Coral customers can contact. Call ADAPT WASTE to discuss your cleanup.
 - [Junk removal service Cape Coral](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/junk-removal-service-cape-coral/): Junk removal service Cape Coral for clearing unwanted belongings. Call ADAPT WASTE Dumpster Rentals to describe the items and discuss your options.
@@ -55,4 +55,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/adapt-waste-dumpster-rentals-cape-coral/news/rss.xml)
-- [Main resource site](https://adapt-waste-cape-coral-rentals.localbusinesses1.chatgpt.site)
+- [Main resource site](https://adapt-waste-cape-coral.localwebsites.chatgpt.site)
